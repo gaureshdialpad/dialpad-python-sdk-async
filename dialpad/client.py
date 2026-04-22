@@ -10,6 +10,7 @@ from .resources import (
   UserResource,
   CallResource,
   NumberResource,
+  OAuthAppsResource,
   OfficeResource,
   WebhookResource,
   CompanyResource,
@@ -148,6 +149,10 @@ class DialpadClient(object):
   @cached_property
   def number(self):
     return NumberResource(self)
+
+  @cached_property
+  def oauth_apps(self):
+    return OAuthAppsResource(self)
 
   @cached_property
   def office(self):

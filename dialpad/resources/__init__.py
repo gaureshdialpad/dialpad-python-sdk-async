@@ -9,6 +9,7 @@ from .contact import ContactResource
 from .department import DepartmentResource
 from .event_subscription import EventSubscriptionResource
 from .number import NumberResource
+from .oauth_apps import OAuthAppsResource
 from .office import OfficeResource
 from .room import RoomResource
 from .sms import SMSResource

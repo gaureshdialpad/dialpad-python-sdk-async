@@ -12,7 +12,7 @@ For information about the API itself, head on over to our
 Just use everyone's favourite python package installer: `pip`
 
 ```bash
-pip install python-dialpad
+pip install python-dialpad-httpx-open
 ```
 
 ## Usage

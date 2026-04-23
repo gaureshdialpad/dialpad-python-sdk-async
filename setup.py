@@ -9,15 +9,15 @@ def readme():
 
 
 setup(
-  name='python-dialpad-httpx',
-  version='1.1.0',
-  description='A python wrapper for the Dialpad REST API',
+  name='python-dialpad-httpx-open',
+  version='1.0.0',
+  description='A clone of the python wrapper for the Dialpad REST API',
   long_description=readme(),
   long_description_content_type="text/markdown",
-  author='Jake Nielsen',
-  author_email='jnielsen@dialpad.com',
+  author='Gauresh Shirodkar',
+  author_email='gshirodkar@dialpad.com',
   license='MIT',
-  url='https://github.com/dialpad/dialpad-python-sdk',
+  url='https://github.com/gaureshdialpad/dialpad-python-sdk-async',
   install_requires=[
     'cached-property',
     'certifi',

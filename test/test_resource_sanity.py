@@ -2,7 +2,7 @@
 
 """Tests to automatically detect common issues with resource definitions.
 
-In particular these tests will look through the files in dialpad-python-sdk/dialpad/resources/ and
+In particular these tests will look through the files in dialpad-python-sdk-async/dialpad/resources/ and
 ensure:
 
 - All subclasses of DialpadResource are exposed directly in resources/__init__.py

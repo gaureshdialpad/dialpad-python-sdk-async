@@ -1,6 +1,6 @@
 #!/bin/bash
 
-DOC="Build and release a new version of the python-dialpad package.
+DOC="Build and release a new version of the python-dialpad-httpx-open package.
 
 Usage:
   create_version.sh [-h] [--patch|--minor|--major] [--bump-only|--no-upload]

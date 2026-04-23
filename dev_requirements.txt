@@ -9,4 +9,4 @@ bump2version
 swagger-spec-validator == 2.7.3
 swagger-stub == 0.2.1
 jsonschema<4.0
-git+https://github.com/jakedialpad/swagger-parser@v1.0.1b#egg=swagger-parser
+git+https://github.com/gaureshdialpad/swagger-parser@v1.0.1b#egg=swagger-parser
